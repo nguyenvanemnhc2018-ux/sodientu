@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ĐỌC HIỂU: Cái giá của lãng quên - Phan Thành Nam</title>
+    <!-- Thư viện Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Thư viện MathJax CDN (không dùng polyfill.io) -->
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js"></script>
+    <style>
+        body {
+            background-color: #f4f7f9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #1e293b;
+        }
+        /* Nút bấm màu chủ đạo #33FF33 */
+        .btn-green {
+            background-color: #33FF33;
+            color: #0f172a;
+            font-weight: 700;
+            transition: all 0.2s ease-in-out;
+        }
+        .btn-green:hover {
+            background-color: #22dd22;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.15);
+        }
+        /* Bảng biểu chuẩn */
+        .custom-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .custom-table th,
+        .custom-table td {
+            border: 1px solid #cbd5e0;
+            padding: 0.75rem;
+            text-align: center;
+        }
+        .custom-table th {
+            background-color: #e2e8f0;
+            font-weight: 700;
+            color: #0f172a;
+        }
+        /* Khung câu hỏi & đáp án */
+        .qa-question {
+            background-color: #edf2f7;
+            border-left: 4px solid #1e3a8a;
+        }
+        /* Hiệu ứng gameshow Ai là triệu phú */
+        .millionaire-bg {
+            background: radial-gradient(circle at top, #1e3a8a 0%, #0f172a 70%, #020617 100%);
+        }
+        .option-label {
+            transition: all 0.2s ease;
+        }
+        .option-label:hover {
+            background-color: rgba(37, 99, 235, 0.35);
+            border-color: #facc15;
+        }
+    </style>
+</head>
+<body class="min-h-screen antialiased">
+
+    <!-- Thẻ div chủ bao bọc toàn bộ nội dung -->
+    <div class="max-w-5xl mx-auto space-y-6 p-4 md:p-6">
+
+        <!-- 1. HEADER -->
+        <header class="rounded-[12px] overflow-hidden shadow-md">
+            <!-- Khối trên: Tên Chương (#1e3a8a) -->
+            <div class="bg-[#1e3a8a] py-3 px-4 border-b border-white/40 text-center">
+                <p class="text-white font-bold tracking-widest uppercase text-sm md:text-base">
+                    ĐỌC HIỂU
+                </p>
+            </div>
+            <!-- Khối dưới: Tên Bài (#2563eb) -->
+            <div class="bg-[#2563eb] py-6 px-4 text-center">
+                <h1 class="text-white font-extrabold uppercase text-2xl md:text-3xl lg:text-4xl tracking-tight leading-snug">
+                    CÁI GIÁ CỦA LÃNG QUÊN - PHAN THÀNH NAM
+                </h1>
+            </div>
+        </header>
+
+        <!-- 2. INTRO BOX (LỜI DẪN) -->
+        <section class="border border-black bg-white rounded-[12px] p-5 shadow-md">
+            <p class="italic text-slate-800 text-base md:text-lg leading-relaxed text-justify">
+                "Trong cuộc sống hiện đại đầy rẫy thông tin và những trải nghiệm buồn vui, liệu việc ghi nhớ tất cả có phải là điều tốt nhất? Lãng quên thực sự là một sự mất mát đáng tiếc hay chính là một cơ chế sinh tồn cần thiết để con người trưởng thành? Hãy cùng khám phá qua văn bản nghị luận sâu sắc dưới đây!"
+            </p>
+        </section>
+
+        <!-- 3. MỤC I: VĂN BẢN ĐỌC HIỂU -->
+        <section class="bg-white rounded-[12px] shadow-md p-6 space-y-5">
+            <h2 class="flex items-center text-xl md:text-2xl font-bold uppercase text-slate-900 border-b-4 border-slate-900 pb-2">
+                <span class="inline-flex items-center justify-center w-8 h-8 bg-slate-900 text-white font-bold mr-2 rounded-none text-lg">I</span>
+                VĂN BẢN ĐỌC HIỂU
+            </h2>
+
+            <div class="space-y-4 text-slate-800 text-base md:text-lg leading-relaxed text-justify">
+                <p class="indent-8">
+                    <span class="inline-block text-xs font-semibold text-blue-700 bg-blue-50 px-1.5 py-0.5 rounded mr-1 indent-0">[Đoạn 1]</span>
+                    Để tồn tại được, để giữ được trật tự, dù trong vũ trụ hay trong tâm trí, chúng ta buộc phải “trả giá” bằng cách biết quên. Đó là định luật của vật lý và cũng là định luật của nhân sinh.
+                </p>
+                <p class="indent-8">
+                    <span class="inline-block text-xs font-semibold text-blue-700 bg-blue-50 px-1.5 py-0.5 rounded mr-1 indent-0">[Đoạn 2]</span>
+                    Tâm lý của con người nằm trên một đường quân bình mong manh giữa hai thái cực nhớ và quên. Thông thường, mọi người nghĩ rằng trí nhớ là tài sản còn quên là mất mát. Nhưng điều đó không hẳn là đúng. Hàng ngày, khi bơm một lượng thông tin khổng lồ vào hệ thần kinh, ta tưởng mình đang biết nhiều hơn, nhưng thực ra chỉ đang bị tràn thông tin một cách thụ động, dần dần mất khả năng ngồi yên để nuôi một ý nghĩ đến nơi đến chốn. Khi kí ức quá nhiều trì níu ta, thì cái quên bắt đầu hiện ra như một cơ chế tự vệ của trí tuệ, là điều kiện để bộ não còn chỗ trống để học thêm.
+                </p>
+                <p class="indent-8">
+                    <span class="inline-block text-xs font-semibold text-blue-700 bg-blue-50 px-1.5 py-0.5 rounded mr-1 indent-0">[Đoạn 3]</span>
+                    Cái quên sẽ giúp kí ức quyết định phần nào được phép sống sót. Nếu khư khư giữ lại mọi kí ức, không thể quên mọi xây xước của cuộc sống trong quá khứ, chúng ta sẽ không còn khoảng trống để đón nhận cái tươi tắn của thực tại. Chính ở điểm này, cái quên mới hiện ra với tất cả nét bi tráng của nó. Ta muốn giữ trật tự bên trong, giữ khả năng đón nhận những ý tưởng mới, thì ta phải thiêu rụi một phần kí ức của chính mình. Không phải xóa lịch sử, mà xóa quyền thống trị của lịch sử lên hiện tại. Nhưng xoá phần nào giữ phần nào, đó vĩnh viễn là một bài toán tàn khốc của nhận thức và không ai có câu trả lời tối hậu.
+                </p>
+                <p class="indent-8">
+                    <span class="inline-block text-xs font-semibold text-blue-700 bg-blue-50 px-1.5 py-0.5 rounded mr-1 indent-0">[Đoạn 4]</span>
+                    Tạo hoá bao dung ở chỗ nó giấu sự sinh tồn bên dưới lớp vỏ của sự tàn phá. Ta vĩnh viễn không thể bẻ gãy mũi tên thời gian hay ngăn cản sự phân tán của vũ trụ, nhưng ta có thể mượn sự hoại diệt của đất trời để chừa lại một nhịp thở bên trong, và cái quên đúng lúc rốt cuộc là cái giá bắt buộc phải trả để kí ức không tự giết chết chính mình. Dưới lăng kính toán học, “quên” thực chất là đối ngẫu của “nhớ”, cũng như “bớt” là đối ngẫu của “thêm”. Sự trưởng thành của con người giống như nhát đục của nhà điêu khắc: cái đẹp không tới từ việc đắp thêm lên một khối đá thô, mà ở sự tĩnh tại gọt bỏ những phần thừa. Quên, vì thế, chính là những nhát đục của tâm trí để định hình lại những gì thực sự đáng nhớ, để định nghĩa một nhịp đập vẫn đang bền bỉ vang lên giữa muôn vàn tiêu tán.
+                </p>
+                <p class="text-right italic text-sm md:text-base text-slate-600 pt-2">
+                    (Lược trích <strong>Cái giá của lãng quên</strong>, Phan Thành Nam, chuyên trang Tia Sáng của Báo VnExpress, ngày 5/4/2026; truy xuất ngày 15/12/2026)
+                </p>
+            </div>
+
+            <!-- Khung hình minh họa -->
+            <figure class="mt-6 flex flex-col items-center">
+                <div class="w-full max-w-2xl rounded-[12px] overflow-hidden border border-slate-300 bg-slate-100 shadow-sm">
+                    <img src="h1.png"
+                         alt="Minh họa nghệ thuật điêu khắc - gọt bỏ phần thừa để giữ lại điều đáng nhớ"
+                         class="w-full h-auto object-cover"
+                         onerror="this.onerror=null; this.src='https://placehold.co/800x400/e2e8f0/1e3a8a?text=H%C3%ACnh+1%3A+Ngh%E1%BB%87+thu%E1%BA%ADt+%C4%91i%C3%AAu+kh%E1%BA%AFc+t%C3%A2m+tr%C3%AD';">
+                </div>
+                <figcaption class="mt-2 text-sm italic text-slate-600 text-center">
+                    Hình 1: Minh họa nghệ thuật điêu khắc - gọt bỏ phần thừa để giữ lại điều đáng nhớ
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- 4. MỤC II: KIẾN THỨC TRỌNG TÂM -->
+        <section class="bg-white rounded-[12px] shadow-md p-6 space-y-6">
+            <h2 class="flex items-center text-xl md:text-2xl font-bold uppercase text-slate-900 border-b-4 border-slate-900 pb-2">
+                <span class="inline-flex items-center justify-center w-8 h-8 bg-slate-900 text-white font-bold mr-2 rounded-none text-lg">II</span>
+                KIẾN THỨC TRỌNG TÂM
+            </h2>
+
+            <!-- Tiểu mục 1 -->
+            <div class="space-y-3">
+                <h3 class="flex items-center text-lg md:text-xl font-bold text-[#1e3a8a]">
+                    <span class="inline-flex items-center justify-center w-7 h-7 bg-[#2563eb] text-white font-bold text-sm rounded-full mr-2">1</span>
+                    Vấn đề nghị luận &amp; Hệ thống luận điểm chính
+                </h3>
+                <div class="overflow-x-auto rounded-lg">
+                    <table class="custom-table text-sm md:text-base">
+                        <thead>
+                            <tr>
+                                <th class="w-1/6">Phần</th>
+                                <th class="w-1/3">Luận điểm chính</th>
+                                <th class="w-1/2">Ý nghĩa / Nội dung triển khai</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="bg-white">
+                                <td class="font-bold text-[#1e3a8a]">Đoạn 1</td>
+                                <td class="font-semibold">Đặt vấn đề</td>
+                                <td class="text-left">Nêu quy luật chung: để tồn tại và giữ trật tự (vũ trụ hay tâm trí), con người buộc phải biết quên.</td>
+                            </tr>
+                            <tr class="bg-slate-50">
+                                <td class="font-bold text-[#1e3a8a]">Đoạn 2</td>
+                                <td class="font-semibold">Lật ngược định kiến về nhớ và quên</td>
+                                <td class="text-left">Bác bỏ quan niệm "nhớ là tài sản, quên là mất mát"; chỉ ra hiện tượng tràn thông tin và khẳng định "quên" là cơ chế tự vệ của trí tuệ.</td>
+                            </tr>
+                            <tr class="bg-white">
+                                <td class="font-bold text-[#1e3a8a]">Đoạn 3</td>
+                                <td class="font-semibold">Nét bi tráng của sự lãng quên</td>
+                                <td class="text-left">Quên giúp lọc bỏ xây xước để đón thực tại mới; xóa quyền thống trị của lịch sử lên hiện tại dù đây là bài toán nhận thức khó khăn.</td>
+                            </tr>
+                            <tr class="bg-slate-50">
+                                <td class="font-bold text-[#1e3a8a]">Đoạn 4</td>
+                                <td class="font-semibold">Cái quên dưới góc nhìn toán học &amp; triết lý trưởng thành</td>
+                                <td class="text-left">"Quên" là đối ngẫu của "nhớ"; trưởng thành giống như nhát đục điêu khắc gọt bỏ phần thừa để giữ lại điều thực sự đáng nhớ.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Tiểu mục 2 -->
+            <div class="space-y-3">
+                <h3 class="flex items-center text-lg md:text-xl font-bold text-[#1e3a8a]">
+                    <span class="inline-flex items-center justify-center w-7 h-7 bg-[#2563eb] text-white font-bold text-sm rounded-full mr-2">2</span>
+                    Các khái niệm và thao tác lập luận cần nắm
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-blue-50 border border-blue-200 rounded-[12px] p-4 space-y-2">
+                        <h4 class="font-bold text-[#1e3a8a] text-base md:text-lg">📌 Thao tác lập luận bác bỏ</h4>
+                        <p class="text-slate-700 text-sm md:text-base leading-relaxed">
+                            Là thao tác dùng lí lẽ và bằng chứng để chỉ ra chỗ sai lầm, chưa đúng hoặc chưa toàn diện của một ý kiến, quan điểm thông thường, từ đó khẳng định quan điểm đúng đắn của người viết.
+                        </p>
+                        <p class="text-xs md:text-sm italic text-blue-900">
+                            Ví dụ trong bài: Bác bỏ quan niệm "trí nhớ là tài sản còn quên là mất mát".
+                        </p>
+                    </div>
+                    <div class="bg-sky-50 border border-sky-200 rounded-[12px] p-4 space-y-2">
+                        <h4 class="font-bold text-[#1e3a8a] text-base md:text-lg">🎨 Biện pháp tu từ so sánh</h4>
+                        <p class="text-slate-700 text-sm md:text-base leading-relaxed">
+                            Hình ảnh: <em>“Sự trưởng thành của con người giống như nhát đục của nhà điêu khắc”</em>.
+                        </p>
+                        <p class="text-xs md:text-sm italic text-sky-900">
+                            Giúp cụ thể hóa quá trình trưởng thành trừu tượng bằng nghệ thuật điêu khắc: vẻ đẹp đến từ việc biết gọt bỏ những phần thừa.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Khung đặc biệt: Em có biết -->
+            <div class="bg-amber-50 border-l-4 border-amber-500 rounded-r-[12px] p-4 shadow-sm space-y-2">
+                <h4 class="font-bold text-amber-900 text-base md:text-lg flex items-center">
+                    <span class="mr-2">💡</span> Em có biết
+                </h4>
+                <ul class="list-disc list-inside text-slate-800 text-sm md:text-base space-y-1.5 leading-relaxed">
+                    <li>
+                        <strong>Khái niệm “đối ngẫu” trong toán học:</strong> Là hai khái niệm hoặc cấu trúc đối lập nhưng bổ sung, tương ứng song hành với nhau (như <em>thêm</em> và <em>bớt</em>, \(+\) và \(-\)). Tác giả mượn tư duy toán học để khẳng định <em>quên</em> không phải là sự xóa sạch vô nghĩa mà là mặt đối ngẫu cần thiết của <em>nhớ</em>.
+                    </li>
+                    <li>
+                        <strong>Quy luật “tràn thông tin” (Information Overload) trong tâm lý học:</strong> Khi não bộ tiếp nhận quá nhiều dữ liệu vượt ngưỡng xử lí trong thời gian ngắn, khả năng tập trung sâu, tư duy phản biện và ghi nhớ dài hạn sẽ suy giảm mạnh.
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Khung đặc biệt: Em có thể -->
+            <div class="bg-purple-50 border-l-4 border-purple-500 rounded-r-[12px] p-4 shadow-sm space-y-2">
+                <h4 class="font-bold text-purple-900 text-base md:text-lg flex items-center">
+                    <span class="mr-2">🚀</span> Em có thể
+                </h4>
+                <p class="text-slate-800 text-sm md:text-base leading-relaxed">
+                    Em có thể áp dụng kĩ năng đọc hiểu văn bản nghị luận để xác định đúng vấn đề nghị luận, phân tích thao tác bác bỏ và viết đoạn văn nghị luận ngắn khoảng 100 chữ về những giá trị đáng giữ lại trên hành trình trưởng thành.
+                </p>
+            </div>
+        </section>
+
+        <!-- 5. MỤC III: LUYỆN TẬP ĐỌC HIỂU (5,0 ĐIỂM) -->
+        <section class="bg-white rounded-[12px] shadow-md p-6 space-y-5">
+            <h2 class="flex items-center text-xl md:text-2xl font-bold uppercase text-slate-900 border-b-4 border-slate-900 pb-2">
+                <span class="inline-flex items-center justify-center w-8 h-8 bg-slate-900 text-white font-bold mr-2 rounded-none text-lg">III</span>
+                LUYỆN TẬP ĐỌC HIỂU (5,0 ĐIỂM)
+            </h2>
+
+            <div class="space-y-4">
+                <!-- Câu 1 -->
+                <div class="qa-question rounded-r-[12px] p-4 space-y-3">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+                        <p class="font-bold text-slate-900 text-base md:text-lg">
+                            Câu 1 (0,5 điểm): Xác định vấn đề nghị luận của văn bản.
+                        </p>
+                        <button onclick="toggleAnswer('ans-1')" class="btn-green px-4 py-2 rounded-lg text-sm whitespace-nowrap self-start md:self-auto">
+                            Xem lời giải
+                        </button>
+                    </div>
+                    <div id="ans-1" class="hidden bg-green-50 border border-green-300 rounded-lg p-4 text-slate-800 text-sm md:text-base leading-relaxed">
+                        <p><strong>Đáp án chi tiết:</strong></p>
+                        <p>Vấn đề nghị luận của văn bản: <strong>Vai trò/ý nghĩa của sự lãng quên (“cái quên”) đối với sự tồn tại, trật tự tâm trí và quá trình trưởng thành của con người.</strong></p>
+                    </div>
+                </div>
+
+                <!-- Câu 2 -->
+                <div class="qa-question rounded-r-[12px] p-4 space-y-3">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+                        <p class="font-bold text-slate-900 text-base md:text-lg">
+                            Câu 2 (0,5 điểm): Dựa vào đoạn ba của văn bản, chỉ ra lí do không nên khư khư giữ lại mọi kí ức, mọi xây xước của cuộc sống trong quá khứ.
+                        </p>
+                        <button onclick="toggleAnswer('ans-2')" class="btn-green px-4 py-2 rounded-lg text-sm whitespace-nowrap self-start md:self-auto">
+                            Xem lời giải
+                        </button>
+                    </div>
+                    <div id="ans-2" class="hidden bg-green-50 border border-green-300 rounded-lg p-4 text-slate-800 text-sm md:text-base leading-relaxed">
+                        <p><strong>Đáp án chi tiết:</strong></p>
+                        <p>Theo đoạn ba, lí do không nên khư khư giữ lại mọi kí ức, mọi xây xước trong quá khứ là: <strong>chúng ta sẽ không còn khoảng trống để đón nhận cái tươi tắn của thực tại.</strong></p>
+                    </div>
+                </div>
+
+                <!-- Câu 3 -->
+                <div class="qa-question rounded-r-[12px] p-4 space-y-3">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+                        <p class="font-bold text-slate-900 text-base md:text-lg">
+                            Câu 3 (1,0 điểm): Phân tích tác dụng của thao tác nghị luận bác bỏ được sử dụng trong đoạn hai của văn bản.
+                        </p>
+                        <button onclick="toggleAnswer('ans-3')" class="btn-green px-4 py-2 rounded-lg text-sm whitespace-nowrap self-start md:self-auto">
+                            Xem lời giải
+                        </button>
+                    </div>
+                    <div id="ans-3" class="hidden bg-green-50 border border-green-300 rounded-lg p-4 text-slate-800 text-sm md:text-base leading-relaxed space-y-1.5">
+                        <p><strong>Đáp án chi tiết:</strong></p>
+                        <ul class="list-disc list-inside space-y-1">
+                            <li><strong>Quan niệm bị bác bỏ:</strong> Quan niệm thông thường <em>“trí nhớ là tài sản còn quên là mất mát”</em> và ảo tưởng khi bơm một lượng thông tin khổng lồ vào hệ thần kinh là đang biết nhiều hơn.</li>
+                            <li><strong>Tác dụng:</strong> Giúp lật ngược định kiến thông thường, làm rõ bản chất tích cực của sự quên như một cơ chế tự vệ của trí tuệ (tạo chỗ trống để học thêm), đồng thời tạo sức thuyết phục, sự sắc sảo và logic cho lập luận của tác giả.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Câu 4 -->
+                <div class="qa-question rounded-r-[12px] p-4 space-y-3">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+                        <p class="font-bold text-slate-900 text-base md:text-lg">
+                            Câu 4 (1,0 điểm): Trình bày cách hiểu của anh/chị về quan điểm của tác giả trong văn bản: “Không phải xóa lịch sử, mà xóa quyền thống trị của lịch sử lên hiện tại.”
+                        </p>
+                        <button onclick="toggleAnswer('ans-4')" class="btn-green px-4 py-2 rounded-lg text-sm whitespace-nowrap self-start md:self-auto">
+                            Xem lời giải
+                        </button>
+                    </div>
+                    <div id="ans-4" class="hidden bg-green-50 border border-green-300 rounded-lg p-4 text-slate-800 text-sm md:text-base leading-relaxed space-y-1.5">
+                        <p><strong>Đáp án chi tiết:</strong></p>
+                        <ul class="list-disc list-inside space-y-1">
+                            <li><strong>“Xóa lịch sử”</strong> là phủ nhận, chối bỏ hoàn toàn quá khứ (điều không nên và không thể thực hiện).</li>
+                            <li><strong>“Xóa quyền thống trị của lịch sử lên hiện tại”</strong> là không để những kí ức, sai lầm hay vết thương quá khứ chi phối, kìm hãm, đè nặng lên cảm xúc, suy nghĩ và cuộc sống hiện tại; biết buông bỏ đúng lúc để bước tiếp.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Câu 5 -->
+                <div class="qa-question rounded-r-[12px] p-4 space-y-3">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+                        <p class="font-bold text-slate-900 text-base md:text-lg">
+                            Câu 5 (2,0 điểm): Theo anh/chị, trong kí ức của một người trên hành trình trưởng thành, phần nào được phép sống sót, những gì thực sự đáng nhớ? Vì sao? Trả lời khoảng 100 chữ.
+                        </p>
+                        <button onclick="toggleAnswer('ans-5')" class="btn-green px-4 py-2 rounded-lg text-sm whitespace-nowrap self-start md:self-auto">
+                            Xem lời giải
+                        </button>
+                    </div>
+                    <div id="ans-5" class="hidden bg-green-50 border border-green-300 rounded-lg p-4 text-slate-800 text-sm md:text-base leading-relaxed space-y-2">
+                        <p><strong>Đáp án gợi ý (Đoạn văn mẫu khoảng 100 chữ):</strong></p>
+                        <p class="italic">
+                            Trên hành trình trưởng thành, những phần kí ức được phép sống sót và thực sự đáng nhớ chính là các bài học kinh nghiệm rút ra từ sai lầm, tình yêu thương chân thành, sự nâng đỡ từ gia đình và người thân, cùng những giá trị cốt lõi định hình nhân cách. Bởi lẽ, chúng là hành trang quý báu nuôi dưỡng tâm hồn, giúp ta trở nên vững vàng, bao dung và sống sâu sắc hơn. Ngược lại, ta cần buông bỏ những oán giận hay tổn thương vụn vặt để tránh tự kìm hãm bước chân của chính mình hướng tới tương lai.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. MỤC IV: GAMESHOW "AI LÀ TRIỆU PHÚ" (10 CÂU TRẮC NGHIỆM) -->
+        <section class="bg-white rounded-[12px] shadow-md p-6 space-y-5">
+            <h2 class="flex items-center text-xl md:text-2xl font-bold uppercase text-slate-900 border-b-4 border-slate-900 pb-2">
+                <span class="inline-flex items-center justify-center w-8 h-8 bg-slate-900 text-white font-bold mr-2 rounded-none text-lg">IV</span>
+                GAMESHOW “AI LÀ TRIỆU PHÚ” (10 CÂU TRẮC NGHIỆM CỦNG CỐ)
+            </h2>
+
+            <div class="millionaire-bg text-white rounded-[12px] p-4 md:p-6 shadow-xl border-2 border-yellow-400/60">
+                <!-- Tiêu đề Gameshow -->
+                <div class="text-center mb-6 space-y-2">
+                    <div class="inline-block bg-yellow-400 text-slate-950 font-extrabold px-4 py-1 rounded-full text-xs md:text-sm uppercase tracking-wider">
+                        Thử thách 10 mốc tiền thưởng
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-extrabold text-yellow-300 tracking-wide">
+                        ĐƯỜNG ĐẾN TRI THỨC: CÁI GIÁ CỦA LÃNG QUÊN
+                    </h3>
+                    <p class="text-blue-200 text-sm">Chọn đáp án đúng nhất cho từng câu hỏi rồi nhấn nút <strong>NỘP BÀI</strong> ở cuối trò chơi.</p>
+                </div>
+
+                <!-- Thang tiền thưởng 10 mốc -->
+                <div class="grid grid-cols-5 md:grid-cols-10 gap-1.5 mb-6 text-center text-[10px] md:text-xs font-bold">
+                    <div class="bg-blue-900/80 border border-blue-400/50 rounded py-1 text-blue-200">1: 200K</div>
+                    <div class="bg-blue-900/80 border border-blue-400/50 rounded py-1 text-blue-200">2: 400K</div>
+                    <div class="bg-blue-900/80 border border-blue-400/50 rounded py-1 text-blue-200">3: 600K</div>
+                    <div class="bg-blue-900/80 border border-blue-400/50 rounded py-1 text-blue-200">4: 1M</div>
+                    <div class="bg-yellow-500/90 border border-yellow-300 rounded py-1 text-slate-950">5: 2M★</div>
+                    <div class="bg-blue-900/80 border border-blue-400/50 rounded py-1 text-blue-200">6: 5M</div>
+                    <div class="bg-blue-900/80 border border-blue-400/50 rounded py-1 text-blue-200">7: 10M</div>
+                    <div class="bg-blue-900/80 border border-blue-400/50 rounded py-1 text-blue-200">8: 25M</div>
+                    <div class="bg-blue-900/80 border border-blue-400/50 rounded py-1 text-blue-200">9: 50M</div>
+                    <div class="bg-yellow-500/90 border border-yellow-300 rounded py-1 text-slate-950">10: 150M★</div>
+                </div>
+
+                <!-- Danh sách 10 câu hỏi -->
+                <form id="quiz-form" class="space-y-5">
+                    <!-- Quiz Câu 1 -->
+                    <div class="bg-slate-900/70 border border-blue-500/40 rounded-xl p-4 space-y-3">
+                        <p class="font-bold text-yellow-200 text-sm md:text-base">
+                            Câu 1 (200.000đ): Văn bản “Cái giá của lãng quên” của tác giả Phan Thành Nam được đăng tải trên chuyên trang nào?
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-sm">
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q1" value="A" class="accent-yellow-400">
+                                <span><strong>A.</strong> Tia Sáng (Báo VnExpress)</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q1" value="B" class="accent-yellow-400">
+                                <span><strong>B.</strong> Văn nghệ Quân đội</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q1" value="C" class="accent-yellow-400">
+                                <span><strong>C.</strong> Báo Tuổi Trẻ Cuối Tuần</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q1" value="D" class="accent-yellow-400">
+                                <span><strong>D.</strong> Tạp chí Sông Hương</span>
+                            </label>
+                        </div>
+                        <p id="exp-1" class="hidden text-xs md:text-sm rounded-lg p-2 mt-1"></p>
+                    </div>
+
+                    <!-- Quiz Câu 2 -->
+                    <div class="bg-slate-900/70 border border-blue-500/40 rounded-xl p-4 space-y-3">
+                        <p class="font-bold text-yellow-200 text-sm md:text-base">
+                            Câu 2 (400.000đ): Phương thức biểu đạt chính của văn bản trên là gì?
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-sm">
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q2" value="A" class="accent-yellow-400">
+                                <span><strong>A.</strong> Tự sự</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q2" value="B" class="accent-yellow-400">
+                                <span><strong>B.</strong> Miêu tả</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q2" value="C" class="accent-yellow-400">
+                                <span><strong>C.</strong> Nghị luận</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q2" value="D" class="accent-yellow-400">
+                                <span><strong>D.</strong> Biểu cảm</span>
+                            </label>
+                        </div>
+                        <p id="exp-2" class="hidden text-xs md:text-sm rounded-lg p-2 mt-1"></p>
+                    </div>
+
+                    <!-- Quiz Câu 3 -->
+                    <div class="bg-slate-900/70 border border-blue-500/40 rounded-xl p-4 space-y-3">
+                        <p class="font-bold text-yellow-200 text-sm md:text-base">
+                            Câu 3 (600.000đ): Theo đoạn 1, để tồn tại và giữ được trật tự trong vũ trụ hay tâm trí, chúng ta buộc phải làm gì?
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-sm">
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q3" value="A" class="accent-yellow-400">
+                                <span><strong>A.</strong> Ghi nhớ toàn bộ lịch sử</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q3" value="B" class="accent-yellow-400">
+                                <span><strong>B.</strong> “Trả giá” bằng cách biết quên</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q3" value="C" class="accent-yellow-400">
+                                <span><strong>C.</strong> Ngăn cản sự phân tán của vũ trụ</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q3" value="D" class="accent-yellow-400">
+                                <span><strong>D.</strong> Bơm thật nhiều thông tin mới</span>
+                            </label>
+                        </div>
+                        <p id="exp-3" class="hidden text-xs md:text-sm rounded-lg p-2 mt-1"></p>
+                    </div>
+
+                    <!-- Quiz Câu 4 -->
+                    <div class="bg-slate-900/70 border border-blue-500/40 rounded-xl p-4 space-y-3">
+                        <p class="font-bold text-yellow-200 text-sm md:text-base">
+                            Câu 4 (1.000.000đ): Trong đoạn 2, tác giả bác bỏ quan niệm thông thường nào?
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-sm">
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q4" value="A" class="accent-yellow-400">
+                                <span><strong>A.</strong> Thời gian trôi qua không thể quay lại</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q4" value="B" class="accent-yellow-400">
+                                <span><strong>B.</strong> Trí nhớ là tài sản còn quên là mất mát</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q4" value="C" class="accent-yellow-400">
+                                <span><strong>C.</strong> Bộ não cần chỗ trống để học thêm</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q4" value="D" class="accent-yellow-400">
+                                <span><strong>D.</strong> Con người cần ngồi yên để suy ngẫm</span>
+                            </label>
+                        </div>
+                        <p id="exp-4" class="hidden text-xs md:text-sm rounded-lg p-2 mt-1"></p>
+                    </div>
+
+                    <!-- Quiz Câu 5 -->
+                    <div class="bg-slate-900/70 border border-blue-500/40 rounded-xl p-4 space-y-3">
+                        <p class="font-bold text-yellow-200 text-sm md:text-base">
+                            Câu 5 (2.000.000đ ★): Khi kí ức quá nhiều trì níu ta, tác giả ví “cái quên” hiện ra như điều gì?
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-sm">
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q5" value="A" class="accent-yellow-400">
+                                <span><strong>A.</strong> Một sự thất bại của não bộ</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q5" value="B" class="accent-yellow-400">
+                                <span><strong>B.</strong> Một cơ chế tự vệ của trí tuệ</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q5" value="C" class="accent-yellow-400">
+                                <span><strong>C.</strong> Một sự phản bội quá khứ</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q5" value="D" class="accent-yellow-400">
+                                <span><strong>D.</strong> Một căn bệnh của tuổi già</span>
+                            </label>
+                        </div>
+                        <p id="exp-5" class="hidden text-xs md:text-sm rounded-lg p-2 mt-1"></p>
+                    </div>
+
+                    <!-- Quiz Câu 6 -->
+                    <div class="bg-slate-900/70 border border-blue-500/40 rounded-xl p-4 space-y-3">
+                        <p class="font-bold text-yellow-200 text-sm md:text-base">
+                            Câu 6 (5.000.000đ): Theo đoạn 3, bài toán “xóa phần nào, giữ phần nào” được tác giả nhận xét như thế nào?
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-sm">
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q6" value="A" class="accent-yellow-400">
+                                <span><strong>A.</strong> Dễ dàng giải quyết bằng công nghệ</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q6" value="B" class="accent-yellow-400">
+                                <span><strong>B.</strong> Chỉ xảy ra ở người trẻ tuổi</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q6" value="C" class="accent-yellow-400">
+                                <span><strong>C.</strong> Vĩnh viễn là một bài toán tàn khốc của nhận thức</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q6" value="D" class="accent-yellow-400">
+                                <span><strong>D.</strong> Có sẵn công thức chung cho mọi người</span>
+                            </label>
+                        </div>
+                        <p id="exp-6" class="hidden text-xs md:text-sm rounded-lg p-2 mt-1"></p>
+                    </div>
+
+                    <!-- Quiz Câu 7 -->
+                    <div class="bg-slate-900/70 border border-blue-500/40 rounded-xl p-4 space-y-3">
+                        <p class="font-bold text-yellow-200 text-sm md:text-base">
+                            Câu 7 (10.000.000đ): Dưới lăng kính toán học trong đoạn 4, “quên” thực chất là gì của “nhớ”?
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-sm">
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q7" value="A" class="accent-yellow-400">
+                                <span><strong>A.</strong> Đối ngẫu</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q7" value="B" class="accent-yellow-400">
+                                <span><strong>B.</strong> Tỉ lệ thuận</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q7" value="C" class="accent-yellow-400">
+                                <span><strong>C.</strong> Hàm số bậc hai</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q7" value="D" class="accent-yellow-400">
+                                <span><strong>D.</strong> Nghịch đảo</span>
+                            </label>
+                        </div>
+                        <p id="exp-7" class="hidden text-xs md:text-sm rounded-lg p-2 mt-1"></p>
+                    </div>
+
+                    <!-- Quiz Câu 8 -->
+                    <div class="bg-slate-900/70 border border-blue-500/40 rounded-xl p-4 space-y-3">
+                        <p class="font-bold text-yellow-200 text-sm md:text-base">
+                            Câu 8 (25.000.000đ): Biện pháp tu từ nổi bật trong câu: “Sự trưởng thành của con người giống như nhát đục của nhà điêu khắc” là gì?
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-sm">
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q8" value="A" class="accent-yellow-400">
+                                <span><strong>A.</strong> Nhân hóa</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q8" value="B" class="accent-yellow-400">
+                                <span><strong>B.</strong> Hoán dụ</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q8" value="C" class="accent-yellow-400">
+                                <span><strong>C.</strong> So sánh</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q8" value="D" class="accent-yellow-400">
+                                <span><strong>D.</strong> Nói giảm nói tránh</span>
+                            </label>
+                        </div>
+                        <p id="exp-8" class="hidden text-xs md:text-sm rounded-lg p-2 mt-1"></p>
+                    </div>
+
+                    <!-- Quiz Câu 9 -->
+                    <div class="bg-slate-900/70 border border-blue-500/40 rounded-xl p-4 space-y-3">
+                        <p class="font-bold text-yellow-200 text-sm md:text-base">
+                            Câu 9 (50.000.000đ): Cụm từ “cái tươi tắn của thực tại” trong đoạn 3 dùng để chỉ điều gì?
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-sm">
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q9" value="A" class="accent-yellow-400">
+                                <span><strong>A.</strong> Những nỗi buồn trong quá khứ</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q9" value="B" class="accent-yellow-400">
+                                <span><strong>B.</strong> Những trải nghiệm, cơ hội và vẻ đẹp mới mẻ của cuộc sống hiện tại</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q9" value="C" class="accent-yellow-400">
+                                <span><strong>C.</strong> Những quy luật vật lý của vũ trụ</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q9" value="D" class="accent-yellow-400">
+                                <span><strong>D.</strong> Lượng thông tin khổng lồ trên mạng xã hội</span>
+                            </label>
+                        </div>
+                        <p id="exp-9" class="hidden text-xs md:text-sm rounded-lg p-2 mt-1"></p>
+                    </div>
+
+                    <!-- Quiz Câu 10 -->
+                    <div class="bg-slate-900/70 border border-blue-500/40 rounded-xl p-4 space-y-3">
+                        <p class="font-bold text-yellow-200 text-sm md:text-base">
+                            Câu 10 (150.000.000đ ★): Thông điệp bao trùm của văn bản “Cái giá của lãng quên” là gì?
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-sm">
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q10" value="A" class="accent-yellow-400">
+                                <span><strong>A.</strong> Hãy quên hết mọi thứ để sống vô tư</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q10" value="B" class="accent-yellow-400">
+                                <span><strong>B.</strong> Chỉ cần học toán học và vật lý là hiểu được tâm trí</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q10" value="C" class="accent-yellow-400">
+                                <span><strong>C.</strong> Biết lãng quên đúng lúc là điều kiện cần thiết để giữ trật tự tâm trí, bảo vệ kí ức và trưởng thành</span>
+                            </label>
+                            <label class="option-label flex items-center space-x-2 border border-blue-400/50 rounded-lg px-3 py-2 cursor-pointer">
+                                <input type="radio" name="q10" value="D" class="accent-yellow-400">
+                                <span><strong>D.</strong> Trí nhớ con người ngày càng yếu đi theo thời gian</span>
+                            </label>
+                        </div>
+                        <p id="exp-10" class="hidden text-xs md:text-sm rounded-lg p-2 mt-1"></p>
+                    </div>
+
+                    <!-- Nút nộp bài -->
+                    <div class="text-center pt-2">
+                        <button type="button" onclick="checkQuiz()" class="bg-slate-900 hover:bg-slate-800 text-white font-extrabold px-8 py-3 rounded-xl border-2 border-yellow-400 shadow-lg transition transform hover:scale-105 uppercase tracking-wider">
+                            NỘP BÀI
+                        </button>
+                    </div>
+
+                    <!-- Kết quả tổng kết -->
+                    <div id="quiz-result" class="hidden bg-white rounded-xl p-4 text-center font-bold text-base md:text-lg shadow-md"></div>
+                </form>
+            </div>
+        </section>
+
+        <!-- 7. MỤC V: BÀI TẬP PHÂN TÍCH (3 BÀI TẬP) -->
+        <section class="bg-white rounded-[12px] shadow-md p-6 space-y-5">
+            <h2 class="flex items-center text-xl md:text-2xl font-bold uppercase text-slate-900 border-b-4 border-slate-900 pb-2">
+                <span class="inline-flex items-center justify-center w-8 h-8 bg-slate-900 text-white font-bold mr-2 rounded-none text-lg">V</span>
+                BÀI TẬP PHÂN TÍCH
+            </h2>
+
+            <div class="space-y-4">
+                <!-- Bài 1 -->
+                <div class="qa-question rounded-r-[12px] p-4 space-y-3">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+                        <p class="font-bold text-slate-900 text-base md:text-lg">
+                            Bài 1: Phân tích giá trị biểu đạt của hình ảnh so sánh “Sự trưởng thành của con người giống như nhát đục của nhà điêu khắc” ở đoạn cuối văn bản.
+                        </p>
+                        <button onclick="toggleAnswer('bt-1')" class="btn-green px-4 py-2 rounded-lg text-sm whitespace-nowrap self-start md:self-auto">
+                            Xem lời giải
+                        </button>
+                    </div>
+                    <div id="bt-1" class="hidden bg-green-50 border border-green-300 rounded-lg p-4 text-slate-800 text-sm md:text-base leading-relaxed space-y-2">
+                        <p><strong>Hướng dẫn giải chi tiết:</strong></p>
+                        <ul class="list-disc list-inside space-y-1">
+                            <li><strong>Nội dung so sánh:</strong> Đối chiếu quá trình trưởng thành trừu tượng của con người với công việc điêu khắc cụ thể (gọt bỏ đá thừa để tạo tác phẩm).</li>
+                            <li><strong>Giá trị gợi hình, gợi cảm:</strong> Tạo nên hình ảnh giàu tính thẩm mĩ, sâu sắc và dễ hình dung. Thay vì nghĩ trưởng thành là "nhồi nhét thêm", hình ảnh nhấn mạnh việc <em>gọt bỏ những phần thừa</em> (những kí ức độc hại, ồn ào vô nghĩa).</li>
+                            <li><strong>Giá trị tư tưởng:</strong> Khẳng định vai trò chủ động, tĩnh tại của tâm trí: cái quên là những nhát đục tinh tế giúp định hình lại những giá trị thực sự đáng nhớ, làm nên chiều sâu nhân cách.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Bài 2 -->
+                <div class="qa-question rounded-r-[12px] p-4 space-y-3">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+                        <p class="font-bold text-slate-900 text-base md:text-lg">
+                            Bài 2: Phân tích sự kết hợp giữa tư duy khoa học (vật lý, toán học) và cảm quan triết lý nhân sinh trong cách lập luận của Phan Thành Nam.
+                        </p>
+                        <button onclick="toggleAnswer('bt-2')" class="btn-green px-4 py-2 rounded-lg text-sm whitespace-nowrap self-start md:self-auto">
+                            Xem lời giải
+                        </button>
+                    </div>
+                    <div id="bt-2" class="hidden bg-green-50 border border-green-300 rounded-lg p-4 text-slate-800 text-sm md:text-base leading-relaxed space-y-2">
+                        <p><strong>Hướng dẫn giải chi tiết:</strong></p>
+                        <ul class="list-disc list-inside space-y-1">
+                            <li><strong>Biểu hiện tư duy khoa học:</strong> Sử dụng các khái niệm và quy luật như <em>“định luật của vật lý”</em>, <em>“mũi tên thời gian”</em>, <em>“sự phân tán của vũ trụ”</em> (liên tưởng đến entropy), <em>“đối ngẫu”</em> trong toán học.</li>
+                            <li><strong>Biểu hiện triết lý nhân sinh:</strong> Liên hệ các quy luật tự nhiên ấy với đời sống tâm lý con người (<em>“trật tự bên trong”</em>, <em>“xây xước của cuộc sống”</em>, <em>“nhịp đập bền bỉ”</em>, nghệ thuật điêu khắc của sự trưởng thành).</li>
+                            <li><strong>Hiệu quả nghệ thuật:</strong> Tạo nên phong cách nghị luận độc đáo, vừa chặt chẽ, khách quan, sắc sảo về logic, vừa giàu chất thơ, sâu lắng và giàu sức lay động về cảm xúc.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Bài 3 -->
+                <div class="qa-question rounded-r-[12px] p-4 space-y-3">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+                        <p class="font-bold text-slate-900 text-base md:text-lg">
+                            Bài 3: Từ văn bản, viết một đoạn văn ngắn (khoảng 150 chữ) bàn về nghệ thuật “buông bỏ đúng lúc” của người trẻ trong thời đại bùng nổ thông tin.
+                        </p>
+                        <button onclick="toggleAnswer('bt-3')" class="btn-green px-4 py-2 rounded-lg text-sm whitespace-nowrap self-start md:self-auto">
+                            Xem lời giải
+                        </button>
+                    </div>
+                    <div id="bt-3" class="hidden bg-green-50 border border-green-300 rounded-lg p-4 text-slate-800 text-sm md:text-base leading-relaxed space-y-2">
+                        <p><strong>Đoạn văn mẫu tham khảo (khoảng 150 chữ):</strong></p>
+                        <p class="italic">
+                            Trong thời đại bùng nổ thông tin, người trẻ mỗi ngày phải đối mặt với hàng nghìn mẩu tin ngắn, xu hướng ảo và áp lực vô hình từ mạng xã hội. Nếu tham lam tiếp nhận tất cả, tâm trí rất dễ rơi vào trạng thái quá tải, mất khả năng tập trung sâu để nuôi dưỡng một ý tưởng đến nơi đến chốn. Chính vì vậy, “buông bỏ đúng lúc” trở thành một nghệ thuật sống thiết yếu. Buông bỏ không phải là trốn tránh hay thờ ơ trước cuộc đời, mà là chủ động lọc bỏ những ồn ào vô nghĩa, những so sánh tiêu cực và cả những tổn thương cũ kĩ. Khi biết “bớt” đi sự nhiễu loạn bên ngoài, ta mới có khoảng trống bình yên để lắng nghe bản thân, học hỏi những tri thức bền vững và sống trọn vẹn hơn với hiện tại.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. FOOTER -->
+        <footer class="text-center py-4 text-slate-600 font-semibold text-sm border-t border-slate-300">
+            Chương trình GDPT 2018 - Bộ sách thống nhất
+        </footer>
+
+    </div>
+
+    <!-- JavaScript xử lý tương tác -->
+    <script>
+        /**
+         * Hàm ẩn/hiện khung lời giải chi tiết
+         * @param {string} id - ID của thẻ div chứa lời giải
+         */
+        function toggleAnswer(id) {
+            const el = document.getElementById(id);
+            if (!el) return;
+            el.classList.toggle('hidden');
+        }
+
+        /**
+         * Dữ liệu đáp án và giải thích cho 10 câu hỏi trắc nghiệm
+         */
+        const quizData = {
+            q1: {
+                ans: 'A',
+                exp: 'Đúng là A. Theo phần xuất xứ cuối văn bản, bài viết đăng trên chuyên trang Tia Sáng của Báo VnExpress.'
+            },
+            q2: {
+                ans: 'C',
+                exp: 'Đúng là C. Văn bản bàn luận, lập luận bằng lí lẽ và dẫn chứng về vai trò của sự lãng quên -> Nghị luận.'
+            },
+            q3: {
+                ans: 'B',
+                exp: 'Đúng là B. Câu mở đầu nêu rõ: “chúng ta buộc phải ‘trả giá’ bằng cách biết quên.”'
+            },
+            q4: {
+                ans: 'B',
+                exp: 'Đúng là B. Đoạn 2 bác bỏ quan niệm thông thường: “trí nhớ là tài sản còn quên là mất mát”.'
+            },
+            q5: {
+                ans: 'B',
+                exp: 'Đúng là B. Đoạn 2 viết: “cái quên bắt đầu hiện ra như một cơ chế tự vệ của trí tuệ”.'
+            },
+            q6: {
+                ans: 'C',
+                exp: 'Đúng là C. Đoạn 3 nhận xét: “đó vĩnh viễn là một bài toán tàn khốc của nhận thức và không ai có câu trả lời tối hậu”.'
+            },
+            q7: {
+                ans: 'A',
+                exp: 'Đúng là A. Đoạn 4 viết: “Dưới lăng kính toán học, ‘quên’ thực chất là đối ngẫu của ‘nhớ’”.'
+            },
+            q8: {
+                ans: 'C',
+                exp: 'Đúng là C. Có từ so sánh “giống như” kết nối hai vế.'
+            },
+            q9: {
+                ans: 'B',
+                exp: 'Đúng là B. “Cái tươi tắn của thực tại” chỉ những trải nghiệm, cơ hội và vẻ đẹp mới mẻ của cuộc sống hiện tại.'
+            },
+            q10: {
+                ans: 'C',
+                exp: 'Đúng là C. Thông điệp xuyên suốt là biết quên đúng lúc giúp giữ trật tự tâm trí, bảo vệ kí ức và trưởng thành.'
+            }
+        };
+
+        /**
+         * Hàm chấm điểm 10 câu trắc nghiệm Gameshow "Ai là triệu phú"
+         */
+        function checkQuiz() {
+            let score = 0;
+            const total = 10;
+
+            for (let i = 1; i <= total; i++) {
+                const key = 'q' + i;
+                const selected = document.querySelector(`input[name="${key}"]:checked`);
+                const expEl = document.getElementById('exp-' + i);
+                const correctAns = quizData[key].ans;
+
+                if (expEl) {
+                    expEl.classList.remove('hidden', 'bg-green-900/60', 'text-green-200', 'border-green-400', 'bg-red-900/60', 'text-red-200', 'border-red-400', 'border');
+                }
+
+                if (selected && selected.value === correctAns) {
+                    score++;
+                    if (expEl) {
+                        expEl.textContent = '✅ Chính xác! ' + quizData[key].exp;
+                        expEl.classList.add('bg-green-900/60', 'text-green-200', 'border', 'border-green-400');
+                    }
+                } else {
+                    if (expEl) {
+                        const userChoice = selected ? selected.value : 'Chưa chọn';
+                        expEl.textContent = `❌ Chưa đúng (Bạn chọn: ${userChoice}). Đáp án đúng là ${correctAns}. ${quizData[key].exp}`;
+                        expEl.classList.add('bg-red-900/60', 'text-red-200', 'border', 'border-red-400');
+                    }
+                }
+            }
+
+            const resultBox = document.getElementById('quiz-result');
+            if (resultBox) {
+                resultBox.classList.remove('hidden', 'text-green-700', 'text-red-600');
+                if (score === total) {
+                    resultBox.textContent = `🎉 XUẤT SẮC! Bạn trả lời đúng ${score}/${total} câu (100% - Đạt mốc 150.000.000đ)!`;
+                    resultBox.classList.add('text-green-700');
+                } else {
+                    resultBox.textContent = `📊 Bạn trả lời đúng ${score}/${total} câu. Hãy xem lại giải thích màu đỏ ở trên để hoàn thiện kiến thức nhé!`;
+                    resultBox.classList.add('text-red-600');
+                }
+                resultBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        }
+    </script>
+</body>
+</html>
