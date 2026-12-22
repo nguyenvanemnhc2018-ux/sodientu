@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ôn Tập Đọc Hiểu: Bí Quyết Teen Thành Công</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #f4f7f9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #1f2937;
+        }
+        .accent-btn {
+            background-color: #33FF33;
+            color: #0f172a;
+            font-weight: 600;
+            transition: all 0.2s ease-in-out;
+        }
+        .accent-btn:hover {
+            background-color: #26e026;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        .answer-box {
+            display: none;
+            animation: fadeIn 0.3s ease-in-out;
+        }
+        .answer-box.show {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm border-b border-gray-200 sticky top-0 z-10">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <div>
+                <span class="inline-block text-xs font-semibold uppercase tracking-wider text-emerald-700 bg-emerald-100 px-2.5 py-0.5 rounded-full mb-1">
+                    Ngữ Văn THPT • Luyện Tập Đọc Hiểu
+                </span>
+                <h1 class="text-xl sm:text-2xl font-bold text-gray-900">
+                    I. PHẦN ĐỌC HIỂU: BÍ QUYẾT TEEN THÀNH CÔNG
+                </h1>
+            </div>
+            <div class="flex items-center gap-2">
+                <button onclick="toggleAll(true)" class="accent-btn px-4 py-2 rounded-lg text-sm cursor-pointer">
+                    Hiện tất cả đáp án
+                </button>
+                <button onclick="toggleAll(false)" class="bg-gray-200 hover:bg-gray-300 text-gray-800 font-semibold px-4 py-2 rounded-lg text-sm transition cursor-pointer">
+                    Ẩn tất cả
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow max-w-5xl w-full mx-auto px-4 sm:px-6 py-8 space-y-8">
+
+        <!-- Văn bản đọc hiểu -->
+        <section class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6 sm:p-8">
+            <h2 class="text-lg font-bold text-gray-800 mb-4 flex items-center gap-2">
+                <svg class="w-5 h-5 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                </svg>
+                Đọc văn bản sau:
+            </h2>
+            <div class="bg-slate-50 border-l-4 border-emerald-500 p-5 sm:p-6 rounded-r-xl text-gray-700 leading-relaxed space-y-4 text-justify text-base">
+                <p>
+                    Cuộc đời của chúng ta cũng giống như một dòng sông vậy. Và mỗi chúng ta ngồi trên con thuyền xuôi theo dòng chảy cuộc sống. Trong khi con thuyền xuôi theo dòng nước, dòng sông cuộc đời chia thành nhiều ngã rẽ, chảy về những nẻo đường đời khác nhau. Những dòng chảy này tượng trưng cho những hướng đi khác nhau trong cuộc sống. Một số dòng chảy dẫn dắt chúng ta trở thành bác sĩ, lãnh đạo doanh nghiệp, nhà hoạt động bảo vệ môi trường, chính trị gia hoặc giáo viên. Những dòng chảy khác đưa đẩy chúng ta đến chỗ trở thành người gác cổng, dọn vệ sinh, lái xe hoặc bán vé số.
+                </p>
+                <p>
+                    Là một học sinh, con thuyền của bạn vẫn đang ở trong dòng chảy chính. Bạn vẫn có thể quyết định xem mình muốn trôi theo dòng chảy nào và đến bến bờ nào. Nếu mục tiêu của bạn là kinh doanh, bạn cần bắt đầu lái thuyền của mình về hướng đó. Nếu muốn trở thành bác sĩ, bạn phải chèo thuyền về một hướng khác. Cũng giống như dòng sông thật sự, dòng sông cuộc đời cũng có những “luồng nước” mạnh xô đẩy con thuyền của bạn ra khỏi dòng chảy mà bạn muốn đến. Những “luồng nước” này chính là những việc khiến bạn xao nhãng như những trò chơi trên máy vi tính, những đứa bạn xấu, những thói quen xấu và những chương trình tivi vô bổ. Tuy vậy, miễn là bạn tập trung vào mục tiêu của mình và đấu tranh lại “luồng nước” đó, nhất định bạn sẽ đến được nơi mình muốn đến.
+                </p>
+                <p>
+                    Trong khi ấy, hầu hết các bạn trẻ hoàn toàn không có ý niệm gì về việc mình muốn trở thành một người như thế nào trong tương lai. Họ không biết mình đang trôi theo dòng chảy nào và cứ để mặc cho “con thuyền cuộc sống” trôi nổi bập bềnh theo dòng nước đến đâu thì đến. Nếu bạn không bắt đầu đề ra mục tiêu và định hướng ngay từ bây giờ, rất có thể bạn sẽ đi đến một nơi mà bạn không muốn chút nào.
+                </p>
+                <p class="text-right text-sm italic text-gray-600 pt-2">
+                    (Trích <strong>Bí quyết Teen thành công</strong>, Adamkoo &amp; Gary Lee, Trần Đăng Khoa &amp; Uông Xuân Vy dịch, NXB Phụ nữ, 2020, tr.122-123)
+                </p>
+            </div>
+        </section>
+
+        <!-- Câu hỏi và Gợi ý trả lời -->
+        <section class="space-y-6">
+            <h2 class="text-xl font-bold text-gray-900">Thực hiện các yêu cầu:</h2>
+
+            <!-- Câu 1 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6">
+                <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+                    <div class="flex-1">
+                        <h3 class="text-base sm:text-lg font-semibold text-gray-900">
+                            <span class="text-emerald-700 font-bold">Câu 1.</span> Xác định luận đề của văn bản.
+                        </h3>
+                        <textarea rows="2" placeholder="Nhập câu trả lời của em tại đây để tự luyện tập..." class="mt-3 w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-400"></textarea>
+                    </div>
+                    <button onclick="toggleAnswer('ans-1', this)" class="accent-btn px-4 py-2 rounded-lg text-sm shrink-0 cursor-pointer self-start">
+                        Xem đáp án
+                    </button>
+                </div>
+                <div id="ans-1" class="answer-box mt-4 bg-emerald-50 border border-emerald-200 rounded-xl p-4 text-gray-800 text-sm sm:text-base leading-relaxed">
+                    <p class="font-bold text-emerald-800 mb-1">Gợi ý trả lời:</p>
+                    <p><strong>Luận đề:</strong> Sự cần thiết phải xác định mục tiêu, định hướng rõ ràng và chủ động làm chủ con đường tương lai của bản thân (đặc biệt ở lứa tuổi học sinh/người trẻ).</p>
+                </div>
+            </div>
+
+            <!-- Câu 2 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6">
+                <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+                    <div class="flex-1">
+                        <h3 class="text-base sm:text-lg font-semibold text-gray-900">
+                            <span class="text-emerald-700 font-bold">Câu 2.</span> Theo văn bản, những yếu tố nào có thể khiến người trẻ đi chệch khỏi mục tiêu đã xác định?
+                        </h3>
+                        <textarea rows="3" placeholder="Nhập câu trả lời của em tại đây để tự luyện tập..." class="mt-3 w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-400"></textarea>
+                    </div>
+                    <button onclick="toggleAnswer('ans-2', this)" class="accent-btn px-4 py-2 rounded-lg text-sm shrink-0 cursor-pointer self-start">
+                        Xem đáp án
+                    </button>
+                </div>
+                <div id="ans-2" class="answer-box mt-4 bg-emerald-50 border border-emerald-200 rounded-xl p-4 text-gray-800 text-sm sm:text-base leading-relaxed">
+                    <p class="font-bold text-emerald-800 mb-1">Gợi ý trả lời:</p>
+                    <p>Theo văn bản, những yếu tố (“luồng nước” mạnh) khiến người trẻ xao nhãng, bị đẩy ra khỏi dòng chảy/mục tiêu mong muốn gồm:</p>
+                    <ul class="list-disc pl-5 mt-1 space-y-1">
+                        <li>Những trò chơi trên máy vi tính.</li>
+                        <li>Những đứa bạn xấu.</li>
+                        <li>Những thói quen xấu.</li>
+                        <li>Những chương trình tivi vô bổ.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Câu 3 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6">
+                <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+                    <div class="flex-1">
+                        <h3 class="text-base sm:text-lg font-semibold text-gray-900">
+                            <span class="text-emerald-700 font-bold">Câu 3.</span> Phân tích tác dụng của biện pháp tu từ ẩn dụ được sử dụng trong câu văn sau: <em>“Họ không biết mình đang trôi theo dòng chảy nào và cứ để mặc cho “con thuyền cuộc sống” trôi nổi bập bềnh theo dòng nước đến đâu thì đến.”</em>
+                        </h3>
+                        <textarea rows="4" placeholder="Nhập câu trả lời của em tại đây để tự luyện tập..." class="mt-3 w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-400"></textarea>
+                    </div>
+                    <button onclick="toggleAnswer('ans-3', this)" class="accent-btn px-4 py-2 rounded-lg text-sm shrink-0 cursor-pointer self-start">
+                        Xem đáp án
+                    </button>
+                </div>
+                <div id="ans-3" class="answer-box mt-4 bg-emerald-50 border border-emerald-200 rounded-xl p-4 text-gray-800 text-sm sm:text-base leading-relaxed">
+                    <p class="font-bold text-emerald-800 mb-1">Gợi ý trả lời:</p>
+                    <ul class="list-disc pl-5 space-y-1.5">
+                        <li><strong>Biểu hiện:</strong> Hình ảnh <em>“con thuyền cuộc sống”</em> (ẩn dụ cho cuộc đời, số phận, hành trình trưởng thành của mỗi người) gắn với <em>“dòng chảy”</em> (ẩn dụ cho các ngã rẽ, hoàn cảnh, tác động của cuộc sống).</li>
+                        <li><strong>Tác dụng về biểu đạt:</strong> Làm cho câu văn sinh động, giàu hình ảnh, tăng sức gợi hình gợi cảm, giúp người đọc dễ hình dung trạng thái sống thiếu định hướng, buông xuôi.</li>
+                        <li><strong>Tác dụng về nội dung – tư tưởng:</strong> Nhấn mạnh sự thụ động, phó mặc tương lai cho may rủi của nhiều bạn trẻ không có mục tiêu; qua đó cảnh tỉnh người đọc về nguy cơ trôi dạt đến những ngã rẽ không mong muốn.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Câu 4 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6">
+                <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+                    <div class="flex-1">
+                        <h3 class="text-base sm:text-lg font-semibold text-gray-900">
+                            <span class="text-emerald-700 font-bold">Câu 4.</span> Anh/chị có nhận xét gì về quan điểm của tác giả được thể hiện qua câu văn: <em>“Tuy vậy, miễn là bạn tập trung vào mục tiêu của mình và đấu tranh lại “luồng nước” đó, nhất định bạn sẽ đến được nơi mình muốn đến.”</em>
+                        </h3>
+                        <textarea rows="4" placeholder="Nhập câu trả lời của em tại đây để tự luyện tập..." class="mt-3 w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-400"></textarea>
+                    </div>
+                    <button onclick="toggleAnswer('ans-4', this)" class="accent-btn px-4 py-2 rounded-lg text-sm shrink-0 cursor-pointer self-start">
+                        Xem đáp án
+                    </button>
+                </div>
+                <div id="ans-4" class="answer-box mt-4 bg-emerald-50 border border-emerald-200 rounded-xl p-4 text-gray-800 text-sm sm:text-base leading-relaxed">
+                    <p class="font-bold text-emerald-800 mb-1">Gợi ý trả lời:</p>
+                    <ul class="list-disc pl-5 space-y-1.5">
+                        <li><strong>Quan điểm của tác giả:</strong> Đề cao ý chí, sự tập trung vào mục tiêu và tinh thần đấu tranh chống lại cám dỗ để đạt điều mình muốn.</li>
+                        <li><strong>Nhận xét hai chiều:</strong>
+                            <ul class="list-circle pl-5 mt-1 space-y-1">
+                                <li><em>Mặt hợp lý, tích cực:</em> Khẳng định đúng vai trò quyết định của sự chủ động, kỷ luật cá nhân và nghị lực vượt qua xao nhãng; tạo động lực mạnh mẽ cho người trẻ.</li>
+                                <li><em>Góc nhìn toàn diện hơn:</em> Từ <em>“nhất định”</em> mang sắc thái khá tuyệt đối. Thực tế cuộc sống còn chịu chi phối bởi điều kiện kinh tế – xã hội, xuất phát điểm, cơ hội, sức khỏe và những biến cố khách quan bất ngờ. Nên hiểu đây là lời khích lệ tinh thần hơn là công thức đảm bảo tuyệt đối.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Câu 5 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6">
+                <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+                    <div class="flex-1">
+                        <h3 class="text-base sm:text-lg font-semibold text-gray-900">
+                            <span class="text-emerald-700 font-bold">Câu 5.</span> Từ nội dung văn bản, anh/chị hãy trình bày những việc người trẻ cần làm để có thể chủ động lựa chọn và làm chủ hướng đi của cuộc đời mình.
+                        </h3>
+                        <textarea rows="4" placeholder="Nhập câu trả lời của em tại đây để tự luyện tập..." class="mt-3 w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-400"></textarea>
+                    </div>
+                    <button onclick="toggleAnswer('ans-5', this)" class="accent-btn px-4 py-2 rounded-lg text-sm shrink-0 cursor-pointer self-start">
+                        Xem đáp án
+                    </button>
+                </div>
+                <div id="ans-5" class="answer-box mt-4 bg-emerald-50 border border-emerald-200 rounded-xl p-4 text-gray-800 text-sm sm:text-base leading-relaxed">
+                    <p class="font-bold text-emerald-800 mb-1">Gợi ý trả lời:</p>
+                    <p>Từ gợi ý của văn bản và liên hệ thực tiễn, người trẻ cần:</p>
+                    <ul class="list-disc pl-5 mt-1 space-y-1">
+                        <li>Xác định sớm mục tiêu nghề nghiệp, giá trị sống và lộ trình phù hợp với năng lực, sở thích của bản thân.</li>
+                        <li>Nhận diện và chủ động tiết chế các yếu tố gây xao nhãng (trò chơi điện tử, mạng xã hội vô bổ, thói quen trì hoãn, môi trường tiêu cực).</li>
+                        <li>Rèn luyện tính kỷ luật, khả năng tự học và sự kiên trì theo đuổi kế hoạch khi gặp trở ngại.</li>
+                        <li>Linh hoạt điều chỉnh mục tiêu khi có biến cố khách quan, đồng thời tìm kiếm sự hỗ trợ, định hướng đúng lúc từ gia đình, thầy cô và những người bạn tích cực.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 mt-12">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-5 text-center text-sm text-gray-500 font-medium">
+            Chương trình GDPT 2018 - Bộ sách thống nhất
+        </div>
+    </footer>
+
+    <script>
+        function toggleAnswer(id, btn) {
+            const box = document.getElementById(id);
+            const isShown = box.classList.contains('show');
+            if (isShown) {
+                box.classList.remove('show');
+                btn.textContent = 'Xem đáp án';
+            } else {
+                box.classList.add('show');
+                btn.textContent = 'Ẩn đáp án';
+            }
+        }
+
+        function toggleAll(show) {
+            const boxes = document.querySelectorAll('.answer-box');
+            const buttons = document.querySelectorAll('button[onclick^="toggleAnswer"]');
+            boxes.forEach(box => {
+                if (show) {
+                    box.classList.add('show');
+                } else {
+                    box.classList.remove('show');
+                }
+            });
+            buttons.forEach(btn => {
+                btn.textContent = show ? 'Ẩn đáp án' : 'Xem đáp án';
+            });
+        }
+    </script>
+</body>
+</html>
